@@ -1,0 +1,42 @@
+# Python cache va compiled fayllar
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.log
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# OS fayllar
+.DS_Store
+Thumbs.db
+
+# IDE fayllar
+.vscode/
+.idea/
+*.iml
+
+# Docker
+*.pid
+*.seed
+*.bak
+
+# PyCharm project
+*.ipr
+*.iws
+
+# Test coverage
+.coverage
+htmlcov/
+.tox/
+pytest_cache/
+
+# Local configs
+.env
+.env.*

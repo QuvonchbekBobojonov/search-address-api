@@ -1,0 +1,8 @@
+version: "3"
+
+services:
+  search-address:
+    build: .
+    container_name: search-address-api
+    ports:
+      - "8000:8000"
